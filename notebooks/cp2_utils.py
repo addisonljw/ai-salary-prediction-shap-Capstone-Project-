@@ -192,7 +192,7 @@ SO2024_MALAYSIA = {"n": 54, "median": 18116.0, "q25": 10594.0, "q75": 27969.0}
 
 # Reference deviation of each country's senior experience effect from the
 # pooled effect (log scale). Used for the country-level check in Notebook 3.
-CALIBRATED_SENIOR_DEVIATION = {
+REFERENCE_SENIOR_DEVIATION = {
     'Algeria': -0.0682849981144697,
     'American Samoa': 0.0,
     'Argentina': 0.166258242383037,
