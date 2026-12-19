@@ -1,0 +1,12 @@
+,records
+salary missing,2871
+salary <= 0,1398
+"salary > USD 2,000,000",690
+salary more than 20 times or less than 1/20 of its country median,2106
+work year missing or not 2024/2025,1181
+"years of experience missing, negative or above 60",1348
+years of experience outside the experience-level bracket,2783
+country and city both missing,1091
+country missing but city present,965
+required skills missing or blank,1083
+salary tier inconsistent with salary,7560

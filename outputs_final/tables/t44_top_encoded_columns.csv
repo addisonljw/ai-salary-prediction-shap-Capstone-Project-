@@ -1,0 +1,26 @@
+column,mean_abs_shap
+GDP per capita (log),0.32902780274786997
+Country: USA,0.07519575321525304
+Years of experience,0.056969134391235556
+Category: Data Analytics & BI,0.05694426196185959
+Company size,0.04708459066714451
+Experience level,0.041681333054224376
+Arrangement: On-site,0.0335296388973762
+Industry: Technology,0.03328697651025105
+Arrangement: Remote,0.020350385364819354
+City: San Francisco,0.01927712155968614
+Industry: Finance & Insurance,0.017661791921242016
+Industry: Education & Research,0.0168530961302336
+Education: Master's,0.015698388493549504
+Skill: Excel,0.014096279704112874
+Skill: PowerPoint,0.013216876791614112
+Country: Malaysia,0.013080084649704853
+Education: PhD/Professional,0.012737527886305661
+Category: Other Data Roles,0.011315192543653181
+Country: France,0.010600083694302726
+Skill: Microsoft Office,0.010356070027831683
+Country: Indonesia,0.009999299385028243
+Arrangement: Hybrid,0.009137173719119046
+City: Beijing,0.00891895970138421
+Category: Data Science,0.00817904693984445
+Title: Software Engineer,0.0077422111094702095

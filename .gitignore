@@ -1,0 +1,16 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+catboost_info/
+
+# Large or regenerable outputs (rebuilt by the notebooks)
+outputs_final/clean.pkl
+outputs_final/models/
+outputs_quick/
+
+# Environments and OS files
+.venv/
+venv/
+.DS_Store
+Thumbs.db

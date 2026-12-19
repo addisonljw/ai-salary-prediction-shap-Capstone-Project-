@@ -1,0 +1,11 @@
+,distinct labels,distinct after normalising case and spacing,records with stray spaces
+job_title,807,384,1198
+job_category,50,10,612
+experience_level,4,4,0
+education_required,17,13,32
+industry,60,12,1262
+company_size,7,5,0
+remote_work,12,7,855
+city,886,285,1590
+country,99,96,29
+UN_region,15,15,0

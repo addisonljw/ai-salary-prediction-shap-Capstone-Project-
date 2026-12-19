@@ -1,0 +1,16 @@
+city,country,size,median
+Shanghai,China,6792,51800.0
+Shenzhen,China,4786,52200.0
+Hangzhou,China,2905,52400.0
+Beijing,China,7752,67200.0
+Paris,France,2881,67400.0
+London,UK,2571,90100.0
+Tokyo,Japan,3741,97700.0
+Washington,USA,3072,135900.0
+Boston,USA,4632,138900.0
+Los Angeles,USA,3989,139114.0
+Austin,USA,3494,139200.0
+New York,USA,10199,140200.0
+Chicago,USA,3029,140400.0
+Seattle,USA,6083,140400.0
+San Francisco,USA,12094,175200.0

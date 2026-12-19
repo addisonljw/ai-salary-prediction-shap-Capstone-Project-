@@ -1,0 +1,21 @@
+,0
+rows in,171938.0
+labels standardised,19576.0
+skill lists standardised,5961.0
+country recovered from city,883.0
+region recovered from country,0.0
+dropped: salary missing,2871.0
+"dropped: salary not plausible (<= 0 or > 2,000,000)",2088.0
+dropped: work year missing or not 2024/2025,1181.0
+dropped: years of experience missing or outside 0-60,1348.0
+dropped: country unrecoverable,1173.0
+dropped: skills missing,1083.0
+dropped: salary implausible for its country (> 20x or < 1/20 of the country median),19.0
+dropped: years contradict experience level,1729.0
+dropped: duplicates,1264.0
+imputed: industry,1534.0
+imputed: company_size,1017.0
+imputed: remote_work,2279.0
+imputed: education_required,1215.0
+rows out,159182.0
+share removed %,7.42

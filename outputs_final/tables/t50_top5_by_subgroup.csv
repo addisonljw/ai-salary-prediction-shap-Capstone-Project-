@@ -1,0 +1,7 @@
+,Rank 1,Rank 2,Rank 3,Rank 4,Rank 5
+International,GDP per capita (log),Country,Job category,Industry,Years of experience
+United States,Job category,Industry,Company size,City,Job title
+China,Work arrangement,Job category,Company size,Industry,Years of experience
+Rest of world,GDP per capita (log),Country,Job category,Years of experience,Industry
+South-eastern Asia,GDP per capita (log),Country,Years of experience,Job category,Industry
+Malaysia,Years of experience,Industry,Experience level,Job category,Work arrangement

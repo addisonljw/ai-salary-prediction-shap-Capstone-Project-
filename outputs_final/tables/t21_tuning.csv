@@ -1,0 +1,13 @@
+,best parameters,CV RMSE (log)
+Ridge,"{""alpha"": 10}",0.3985
+Lasso,"{""alpha"": 1e-05}",0.3985
+ElasticNet,"{""alpha"": 0.0001, ""l1_ratio"": 0.3}",0.3987
+Decision Tree,"{""max_depth"": 20, ""min_samples_leaf"": 50}",0.4142
+Random Forest,"{""min_samples_leaf"": 3}",0.3992
+Extra Trees,"{""min_samples_leaf"": 3}",0.4024
+Gradient Boosting,"{""max_depth"": 8}",0.3911
+SVR,"{""C"": 1}",0.4156
+KNN,"{""n_neighbors"": 20}",0.4441
+XGBoost,"{""learning_rate"": 0.039, ""max_depth"": 8, ""n_estimators"": 1500, ""subsample"": 0.6, ""colsample_bytree"": 0.944, ""min_child_weight"": 18.9608, ""reg_lambda"": 0.1479}",0.3729
+LightGBM,"{""learning_rate"": 0.093, ""num_leaves"": 23, ""max_depth"": 11, ""n_estimators"": 840, ""subsample"": 0.7581, ""colsample_bytree"": 0.9487, ""min_child_samples"": 74, ""reg_lambda"": 0.4499}",0.3728
+CatBoost,"{""learning_rate"": 0.1237, ""depth"": 8, ""iterations"": 1200, ""l2_leaf_reg"": 10.0}",0.3693

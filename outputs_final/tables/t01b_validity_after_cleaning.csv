@@ -1,0 +1,16 @@
+,records
+missing values (any column),0
+repeated record identifiers,0
+salary <= 0,0
+"work_year not in {2024, 2025}",0
+experience_level outside documented list,0
+company_size outside documented list,0
+education outside documented list,0
+remote_work outside documented list,0
+years_of_experience outside experience bracket,0
+salary_tier inconsistent with salary,0
+country mapped to more than one UN region,0
+city name used in more than one country,2
+labels differing only in case or spacing,0
+years_of_experience > 25 (retained),558
+records with a repeated skill,0

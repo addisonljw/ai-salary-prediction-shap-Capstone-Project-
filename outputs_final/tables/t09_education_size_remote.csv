@@ -1,0 +1,14 @@
+,,size,median
+education_required,Bachelor's,85038,87400.0
+education_required,Diploma,3227,83866.0
+education_required,High School,3264,82150.0
+education_required,Master's,55582,87400.0
+education_required,PhD/Professional,12071,107600.0
+company_size,"Enterprise (5,000+)",40235,103600.0
+company_size,"Large (500-4,999)",34969,92300.0
+company_size,Medium (100-499),33492,81400.0
+company_size,Micro (2-9),8994,76450.0
+company_size,Small (10-99),41492,80900.0
+remote_work,Hybrid,75437,90000.0
+remote_work,On-site,35363,65684.0
+remote_work,Remote,48382,105500.0

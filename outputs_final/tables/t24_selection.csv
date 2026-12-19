@@ -1,0 +1,7 @@
+,0
+best,CatBoost
+runner_up,XGBoost
+fold_r2_diff,0.005752689308791259
+paired_t_p,5.0406683864899614e-09
+wilcoxon_p,4.2313013754489378e-22
+mean_abs_err_diff_usd,-386.2968552433407
