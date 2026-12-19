@@ -48,8 +48,3 @@ outputs_final/
 3. Outputs are written to `outputs_final/`. Fitted models are cached in `outputs_final/models/`, which is not stored in this repository because the files are large; they are rebuilt on the first run.
 
 A full run took about two hours on a laptop limited to two processor threads with no GPU, most of it in `02_modelling.ipynb`. To check that everything runs before committing to a full run, set `CP2_QUICK=1`; every notebook then runs on a small sample with small models and writes to a separate `outputs_quick/` folder so that its numbers cannot be mistaken for results.
-
-
-## Copyright
-
-Copyright © 2026 Addison Loo Jie Wen. All rights reserved. No licence is granted to copy, modify or redistribute the code, data or outputs in this repository without permission.
